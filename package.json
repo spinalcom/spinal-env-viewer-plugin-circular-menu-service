@@ -6,11 +6,16 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
+  "engines": {
+    "node": ">=24"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "spinal-env-viewer-context-menu-service": "git+https://github.com/spinalcom/spinal-env-viewer-context-menu-service.git",
+    "spinal-env-viewer-context-menu-service": "git+https://github.com/spinalcom/spinal-env-viewer-context-menu-service.git"
+  },
+  "peerDependencies": {
     "vue": "^2.0.1"
   }
 }
